@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "gNwHr8zO0Hi5TsSXfS4B4Dgh5uzLHdyz2qQBsrhYgvI7cCIDVsKVAyfTlhtZet7MR3PVXiCtpgbmijGTutAlWg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Anna\\source\\repos\\Cosmic Cat Adventures\\Cosmic Cat Adventures\\Cosmic Cat Adventures.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Anna\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.19\\microsoft.windowsdesktop.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Anna\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.19\\microsoft.netcore.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Anna\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.19\\microsoft.aspnetcore.app.ref.6.0.19.nupkg.sha512",
+    "C:\\Users\\Anna\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.19\\microsoft.netcore.app.host.win-x64.6.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}
