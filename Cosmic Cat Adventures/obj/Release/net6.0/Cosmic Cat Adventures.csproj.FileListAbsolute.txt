@@ -1,0 +1,15 @@
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\bin\Release\net6.0\Cosmic Cat Adventures.exe
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\bin\Release\net6.0\Cosmic Cat Adventures.deps.json
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\bin\Release\net6.0\Cosmic Cat Adventures.runtimeconfig.json
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\bin\Release\net6.0\Cosmic Cat Adventures.dll
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\bin\Release\net6.0\Cosmic Cat Adventures.pdb
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.csproj.AssemblyReference.cache
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.AssemblyInfoInputs.cache
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.AssemblyInfo.cs
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.csproj.CoreCompileInputs.cache
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.dll
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\refint\Cosmic Cat Adventures.dll
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.pdb
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\Cosmic Cat Adventures.genruntimeconfig.cache
+C:\Users\Anna\source\repos\Cosmic Cat Adventures\Cosmic Cat Adventures\obj\Release\net6.0\ref\Cosmic Cat Adventures.dll

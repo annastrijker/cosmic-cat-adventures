@@ -1,0 +1,5 @@
+C:\Users\Anna\Desktop\New folder\Cosmic Cat Adventures.exe
+C:\Users\Anna\Desktop\New folder\Cosmic Cat Adventures.dll
+C:\Users\Anna\Desktop\New folder\Cosmic Cat Adventures.deps.json
+C:\Users\Anna\Desktop\New folder\Cosmic Cat Adventures.runtimeconfig.json
+C:\Users\Anna\Desktop\New folder\Cosmic Cat Adventures.pdb
